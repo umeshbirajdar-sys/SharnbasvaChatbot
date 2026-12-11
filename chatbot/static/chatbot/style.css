@@ -1,0 +1,453 @@
+
+/* =========================================
+   GLOBAL DESIGN
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f5fb;
+    color: #263247;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.university-navbar {
+    background: linear-gradient(120deg, #102b55, #194b86);
+    padding: 17px 0;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* =========================================
+   MAIN SECTION
+========================================= */
+
+.main-section {
+    padding: 45px 0;
+    min-height: 90vh;
+}
+
+.heading-section {
+    margin-bottom: 32px;
+}
+
+.university-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #173f78, #3477bd);
+    color: white;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin: auto auto 18px;
+    box-shadow: 0 8px 20px rgba(23, 63, 120, 0.2);
+}
+
+.heading-section h1 {
+    font-size: 32px;
+    font-weight: 750;
+    color: #102b55;
+    letter-spacing: -0.5px;
+}
+
+.heading-section p {
+    color: #68768a;
+    max-width: 620px;
+    margin: 12px auto;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.online-status {
+    color: #198754;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    background: #20b66b;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 6px;
+    box-shadow: 0 0 8px rgba(32, 182, 107, 0.4);
+}
+
+/* =========================================
+   CHAT CONTAINER
+========================================= */
+
+.chat-container {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(20, 43, 75, 0.10);
+    border: 1px solid #e5eaf1;
+    transition: 0.3s;
+}
+
+.chat-container:hover {
+    box-shadow: 0 15px 45px rgba(20, 43, 75, 0.13);
+}
+
+/* =========================================
+   CHAT HEADER
+========================================= */
+
+.chat-header {
+    background: linear-gradient(120deg, #173b70, #245c9b);
+    color: white;
+    padding: 21px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.chat-header h5 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.chat-header small {
+    color: #d5e1f1;
+    font-size: 12px;
+}
+
+.bot-avatar,
+.message-avatar {
+    width: 43px;
+    height: 43px;
+    background: #ffffff;
+    color: #173b70;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+/* =========================================
+   CHAT MESSAGES
+========================================= */
+
+.chat-messages {
+    height: 400px;
+    padding: 28px;
+    overflow-y: auto;
+    background: #f9fbff;
+    scroll-behavior: smooth;
+}
+
+.chat-messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+    background: #cbd7e8;
+    border-radius: 10px;
+}
+
+.chat-messages::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.message {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    animation: messageAppear 0.3s ease;
+}
+
+@keyframes messageAppear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.message-avatar {
+    width: 36px;
+    height: 36px;
+    font-size: 17px;
+    background: #e5edfa;
+}
+
+.message-content {
+    max-width: 80%;
+}
+
+.message-bubble {
+    white-space: pre-line;
+    line-height: 1.8;
+    padding: 14px 18px;
+    border-radius: 5px 17px 17px 17px;
+    background: #eaf0fa;
+    color: #24354d;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.message-content small {
+    display: block;
+    margin-top: 6px;
+    color: #8995a6;
+    font-size: 11px;
+}
+
+/* =========================================
+   USER MESSAGE
+========================================= */
+
+.user-message {
+    justify-content: flex-end;
+}
+
+.user-message .message-bubble {
+    background: linear-gradient(135deg, #173b70, #2864a5);
+    color: white;
+    border-radius: 17px 5px 17px 17px;
+}
+
+.user-message .message-content small {
+    text-align: right;
+}
+
+/* =========================================
+   SUGGESTION BUTTONS
+========================================= */
+
+.suggestion-section {
+    padding: 19px 25px;
+    border-top: 1px solid #edf0f5;
+    background: #ffffff;
+}
+
+.suggestion-section p {
+    font-size: 13px;
+    color: #53647d;
+    font-weight: 700;
+    margin-bottom: 13px;
+}
+
+.suggestion-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.suggestion-btn {
+    background: #f5f8fd;
+    border: 1px solid #d4dfef;
+    color: #173b70;
+    padding: 9px 16px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.suggestion-btn:hover {
+    background: #173b70;
+    color: white;
+    border-color: #173b70;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(23, 59, 112, 0.15);
+}
+
+/* =========================================
+   CHAT INPUT
+========================================= */
+
+.chat-input-area {
+    padding: 20px 25px;
+    border-top: 1px solid #edf0f5;
+    background: white;
+}
+
+.chat-input-area .form-control {
+    padding: 14px 16px;
+    border: 1px solid #dce3ed;
+    border-radius: 10px;
+    font-size: 14px;
+    background: #f9fbff;
+    transition: 0.3s;
+}
+
+.chat-input-area .form-control:focus {
+    box-shadow: 0 0 0 3px rgba(23, 59, 112, 0.08);
+    border-color: #173b70;
+    background: white;
+}
+
+.send-btn {
+    background: linear-gradient(135deg, #173b70, #2864a5);
+    color: white;
+    padding: 0 24px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.send-btn:hover {
+    background: #102b55;
+    color: white;
+    transform: translateY(-1px);
+}
+
+.chat-input-area small {
+    display: block;
+    text-align: center;
+    margin-top: 13px;
+    color: #9aa5b4;
+    font-size: 11px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer-text {
+    text-align: center;
+    margin-top: 24px;
+    color: #8b96a6;
+    font-size: 12px;
+    padding-bottom: 15px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .main-section {
+        padding: 30px 15px;
+    }
+
+    .heading-section h1 {
+        font-size: 26px;
+    }
+
+    .chat-messages {
+        height: 380px;
+        padding: 18px;
+    }
+
+    .message-content {
+        max-width: 88%;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .main-section {
+        padding: 25px 10px;
+    }
+
+    .heading-section h1 {
+        font-size: 23px;
+    }
+
+    .heading-section p {
+        font-size: 13px;
+    }
+
+    .chat-messages {
+        height: 350px;
+        padding: 15px;
+    }
+
+    .chat-header {
+        padding: 15px;
+    }
+
+    .suggestion-section,
+    .chat-input-area {
+        padding: 15px;
+    }
+
+    .navbar-brand {
+        font-size: 14px;
+    }
+
+    .message-content {
+        max-width: 88%;
+    }
+
+    .suggestion-btn {
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+
+    .send-btn {
+        padding: 0 16px;
+    }
+}
+
+
+/* =========================================
+   AI TYPING ANIMATION
+========================================= */
+
+.typing-message .message-bubble {
+    display: inline-block;
+    color: #526783;
+}
+
+.typing-dots span {
+    display: inline-block;
+    animation: typingAnimation 1.2s infinite;
+    font-weight: bold;
+}
+
+.typing-dots span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.typing-dots span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes typingAnimation {
+
+    0%, 60%, 100% {
+        opacity: 0.2;
+        transform: translateY(0);
+    }
+
+    30% {
+        opacity: 1;
+        transform: translateY(-4px);
+    }
+
+}
+
+.send-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
